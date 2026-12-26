@@ -2,7 +2,7 @@
 
 **Did TSLA fall 67% in a day?** On August 25, 2022, Tesla began trading on a 3-for-1 split basis. Comparing consecutive raw closes gives **−66.78%**. Comparing adjusted closes gives **−0.35%**. This example shows how the same CSV can produce both numbers.
 
-[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.0.0](https://github.com/HistoricalData-net/stock-data-examples/releases/tag/v1.0.0)
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.0.0](https://github.com/HistoricalData-net/stock-data-examples/releases/tag/v1.0.0) · [DOI 10.5281/zenodo.25645715](https://doi.org/10.5281/zenodo.25645715)
 
 [Download the free stock sample](https://historicaldata.net/file/stocks_sample_2022H2.zip) (10 MB) · [Stock coverage](https://historicaldata.net/stocks.html) · [Methodology](https://historicaldata.net/methodology.html)
 

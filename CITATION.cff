@@ -9,5 +9,6 @@ repository-code: https://github.com/HistoricalData-net/stock-data-examples
 url: https://github.com/HistoricalData-net/stock-data-examples/releases/tag/v1.0.0
 abstract: Reproduce a TSLA split adjustment, count minute bars by session and identify the last observed TWTR session.
 version: 1.0.0
+doi: 10.5281/zenodo.25645715
 date-released: 2026-12-26
 license: MIT
