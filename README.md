@@ -6,6 +6,8 @@
 
 [Download the free stock sample](https://historicaldata.net/file/stocks_sample_2022H2.zip) (10 MB) · [Stock coverage](https://historicaldata.net/stocks.html) · [Methodology](https://historicaldata.net/methodology.html)
 
+**Using AmiBroker?** [Build and verify daily ASCII files](amibroker/). Compare raw and adjusted bars for four securities, including delisted TWTR. Added after v1.0.0.
+
 ## Reproduce the results
 
 Download [stock_events.py](stock_events.py) and the ZIP above into the same folder. Run this command there with Python 3.10 or newer. No packages, API key or extraction are required.
