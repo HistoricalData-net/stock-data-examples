@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: Please cite the software version and credit the data source separately.
+type: software
+title: Historical US stock data in Python for splits, sessions and delistings
+authors:
+- name: HistoricalData.net
+  website: https://historicaldata.net/
+repository-code: https://github.com/HistoricalData-net/stock-data-examples
+url: https://github.com/HistoricalData-net/stock-data-examples/releases/tag/v1.0.0
+abstract: Reproduce a TSLA split adjustment, count minute bars by session and identify the last observed TWTR session.
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
